@@ -1,0 +1,201 @@
+order_id,customer_id,customer_name,city,order_date,order_status,product_id,product_name,category,quantity,unit_price,line_revenue
+1,1,Ava Patel,Berlin,2025-01-01,completed,101,Laptop,Electronics,2,900.00,1800.00
+2,2,Noah Kim,Munich,2025-01-02,completed,102,Monitor,Electronics,3,250.00,750.00
+3,3,Mia Garcia,Hamburg,2025-01-03,completed,103,Keyboard,Accessories,4,45.00,180.00
+4,4,Liam Chen,Berlin,2025-01-04,completed,104,Mouse,Accessories,5,25.00,125.00
+5,5,Emma Fischer,Cologne,2025-01-05,completed,105,Office Chair,Furniture,1,180.00,180.00
+6,6,Oliver Smith,Frankfurt,2025-01-06,completed,106,Office Desk,Furniture,2,350.00,700.00
+7,7,Sophia Weber,Munich,2025-01-07,pending,107,Headphones,Electronics,3,120.00,360.00
+8,8,Lucas Brown,Berlin,2025-01-08,completed,108,Webcam,Electronics,4,75.00,300.00
+9,9,Isabella Martin,Hamburg,2025-01-09,completed,109,USB Hub,Accessories,5,35.00,175.00
+10,10,James Wilson,Cologne,2025-01-10,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+11,11,Charlotte Lee,Berlin,2025-01-11,completed,101,Laptop,Electronics,2,900.00,1800.00
+12,12,Benjamin Clark,Munich,2025-01-12,completed,102,Monitor,Electronics,3,250.00,750.00
+13,13,Amelia Lewis,Frankfurt,2025-01-13,completed,103,Keyboard,Accessories,4,45.00,180.00
+14,14,Henry Walker,Hamburg,2025-01-14,pending,104,Mouse,Accessories,5,25.00,125.00
+15,15,Harper Hall,Berlin,2025-01-15,completed,105,Office Chair,Furniture,1,180.00,180.00
+16,16,Daniel Young,Cologne,2025-01-16,completed,106,Office Desk,Furniture,2,350.00,700.00
+17,17,Evelyn King,Munich,2025-01-17,completed,107,Headphones,Electronics,3,120.00,360.00
+18,18,Michael Wright,Frankfurt,2025-01-18,completed,108,Webcam,Electronics,4,75.00,300.00
+19,19,Abigail Scott,Berlin,2025-01-19,completed,109,USB Hub,Accessories,5,35.00,175.00
+20,20,Ethan Green,Hamburg,2025-01-20,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+21,1,Ava Patel,Berlin,2025-01-21,pending,101,Laptop,Electronics,2,900.00,1800.00
+22,2,Noah Kim,Munich,2025-01-22,completed,102,Monitor,Electronics,3,250.00,750.00
+23,3,Mia Garcia,Hamburg,2025-01-23,completed,103,Keyboard,Accessories,4,45.00,180.00
+24,4,Liam Chen,Berlin,2025-01-24,completed,104,Mouse,Accessories,5,25.00,125.00
+25,5,Emma Fischer,Cologne,2025-01-25,completed,105,Office Chair,Furniture,1,180.00,180.00
+26,6,Oliver Smith,Frankfurt,2025-01-26,completed,106,Office Desk,Furniture,2,350.00,700.00
+27,7,Sophia Weber,Munich,2025-01-27,completed,107,Headphones,Electronics,3,120.00,360.00
+28,8,Lucas Brown,Berlin,2025-01-28,pending,108,Webcam,Electronics,4,75.00,300.00
+29,9,Isabella Martin,Hamburg,2025-01-29,completed,109,USB Hub,Accessories,5,35.00,175.00
+30,10,James Wilson,Cologne,2025-01-30,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+31,11,Charlotte Lee,Berlin,2025-01-31,completed,101,Laptop,Electronics,2,900.00,1800.00
+32,12,Benjamin Clark,Munich,2025-02-01,completed,102,Monitor,Electronics,3,250.00,750.00
+33,13,Amelia Lewis,Frankfurt,2025-02-02,completed,103,Keyboard,Accessories,4,45.00,180.00
+34,14,Henry Walker,Hamburg,2025-02-03,completed,104,Mouse,Accessories,5,25.00,125.00
+35,15,Harper Hall,Berlin,2025-02-04,pending,105,Office Chair,Furniture,1,180.00,180.00
+36,16,Daniel Young,Cologne,2025-02-05,completed,106,Office Desk,Furniture,2,350.00,700.00
+37,17,Evelyn King,Munich,2025-02-06,completed,107,Headphones,Electronics,3,120.00,360.00
+38,18,Michael Wright,Frankfurt,2025-02-07,completed,108,Webcam,Electronics,4,75.00,300.00
+39,19,Abigail Scott,Berlin,2025-02-08,completed,109,USB Hub,Accessories,5,35.00,175.00
+40,20,Ethan Green,Hamburg,2025-02-09,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+41,1,Ava Patel,Berlin,2025-02-10,completed,101,Laptop,Electronics,2,900.00,1800.00
+42,2,Noah Kim,Munich,2025-02-11,pending,102,Monitor,Electronics,3,250.00,750.00
+43,3,Mia Garcia,Hamburg,2025-02-12,completed,103,Keyboard,Accessories,4,45.00,180.00
+44,4,Liam Chen,Berlin,2025-02-13,completed,104,Mouse,Accessories,5,25.00,125.00
+45,5,Emma Fischer,Cologne,2025-02-14,completed,105,Office Chair,Furniture,1,180.00,180.00
+46,6,Oliver Smith,Frankfurt,2025-02-15,completed,106,Office Desk,Furniture,2,350.00,700.00
+47,7,Sophia Weber,Munich,2025-02-16,completed,107,Headphones,Electronics,3,120.00,360.00
+48,8,Lucas Brown,Berlin,2025-02-17,completed,108,Webcam,Electronics,4,75.00,300.00
+49,9,Isabella Martin,Hamburg,2025-02-18,pending,109,USB Hub,Accessories,5,35.00,175.00
+50,10,James Wilson,Cologne,2025-02-19,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+51,11,Charlotte Lee,Berlin,2025-02-20,completed,101,Laptop,Electronics,2,900.00,1800.00
+52,12,Benjamin Clark,Munich,2025-02-21,completed,102,Monitor,Electronics,3,250.00,750.00
+53,13,Amelia Lewis,Frankfurt,2025-02-22,completed,103,Keyboard,Accessories,4,45.00,180.00
+54,14,Henry Walker,Hamburg,2025-02-23,completed,104,Mouse,Accessories,5,25.00,125.00
+55,15,Harper Hall,Berlin,2025-02-24,completed,105,Office Chair,Furniture,1,180.00,180.00
+56,16,Daniel Young,Cologne,2025-02-25,pending,106,Office Desk,Furniture,2,350.00,700.00
+57,17,Evelyn King,Munich,2025-02-26,completed,107,Headphones,Electronics,3,120.00,360.00
+58,18,Michael Wright,Frankfurt,2025-02-27,completed,108,Webcam,Electronics,4,75.00,300.00
+59,19,Abigail Scott,Berlin,2025-02-28,completed,109,USB Hub,Accessories,5,35.00,175.00
+60,20,Ethan Green,Hamburg,2025-03-01,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+61,1,Ava Patel,Berlin,2025-03-02,completed,101,Laptop,Electronics,2,900.00,1800.00
+62,2,Noah Kim,Munich,2025-03-03,completed,102,Monitor,Electronics,3,250.00,750.00
+63,3,Mia Garcia,Hamburg,2025-03-04,pending,103,Keyboard,Accessories,4,45.00,180.00
+64,4,Liam Chen,Berlin,2025-03-05,completed,104,Mouse,Accessories,5,25.00,125.00
+65,5,Emma Fischer,Cologne,2025-03-06,completed,105,Office Chair,Furniture,1,180.00,180.00
+66,6,Oliver Smith,Frankfurt,2025-03-07,completed,106,Office Desk,Furniture,2,350.00,700.00
+67,7,Sophia Weber,Munich,2025-03-08,completed,107,Headphones,Electronics,3,120.00,360.00
+68,8,Lucas Brown,Berlin,2025-03-09,completed,108,Webcam,Electronics,4,75.00,300.00
+69,9,Isabella Martin,Hamburg,2025-03-10,completed,109,USB Hub,Accessories,5,35.00,175.00
+70,10,James Wilson,Cologne,2025-03-11,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+71,11,Charlotte Lee,Berlin,2025-03-12,completed,101,Laptop,Electronics,2,900.00,1800.00
+72,12,Benjamin Clark,Munich,2025-03-13,completed,102,Monitor,Electronics,3,250.00,750.00
+73,13,Amelia Lewis,Frankfurt,2025-03-14,completed,103,Keyboard,Accessories,4,45.00,180.00
+74,14,Henry Walker,Hamburg,2025-03-15,completed,104,Mouse,Accessories,5,25.00,125.00
+75,15,Harper Hall,Berlin,2025-03-16,completed,105,Office Chair,Furniture,1,180.00,180.00
+76,16,Daniel Young,Cologne,2025-03-17,completed,106,Office Desk,Furniture,2,350.00,700.00
+77,17,Evelyn King,Munich,2025-03-18,pending,107,Headphones,Electronics,3,120.00,360.00
+78,18,Michael Wright,Frankfurt,2025-03-19,completed,108,Webcam,Electronics,4,75.00,300.00
+79,19,Abigail Scott,Berlin,2025-03-20,completed,109,USB Hub,Accessories,5,35.00,175.00
+80,20,Ethan Green,Hamburg,2025-03-21,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+81,1,Ava Patel,Berlin,2025-03-22,completed,101,Laptop,Electronics,2,900.00,1800.00
+82,2,Noah Kim,Munich,2025-03-23,completed,102,Monitor,Electronics,3,250.00,750.00
+83,3,Mia Garcia,Hamburg,2025-03-24,completed,103,Keyboard,Accessories,4,45.00,180.00
+84,4,Liam Chen,Berlin,2025-03-25,pending,104,Mouse,Accessories,5,25.00,125.00
+85,5,Emma Fischer,Cologne,2025-03-26,completed,105,Office Chair,Furniture,1,180.00,180.00
+86,6,Oliver Smith,Frankfurt,2025-03-27,completed,106,Office Desk,Furniture,2,350.00,700.00
+87,7,Sophia Weber,Munich,2025-03-28,completed,107,Headphones,Electronics,3,120.00,360.00
+88,8,Lucas Brown,Berlin,2025-03-29,completed,108,Webcam,Electronics,4,75.00,300.00
+89,9,Isabella Martin,Hamburg,2025-03-30,completed,109,USB Hub,Accessories,5,35.00,175.00
+90,10,James Wilson,Cologne,2025-03-31,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+91,11,Charlotte Lee,Berlin,2025-04-01,pending,101,Laptop,Electronics,2,900.00,1800.00
+92,12,Benjamin Clark,Munich,2025-04-02,completed,102,Monitor,Electronics,3,250.00,750.00
+93,13,Amelia Lewis,Frankfurt,2025-04-03,completed,103,Keyboard,Accessories,4,45.00,180.00
+94,14,Henry Walker,Hamburg,2025-04-04,completed,104,Mouse,Accessories,5,25.00,125.00
+95,15,Harper Hall,Berlin,2025-04-05,completed,105,Office Chair,Furniture,1,180.00,180.00
+96,16,Daniel Young,Cologne,2025-04-06,completed,106,Office Desk,Furniture,2,350.00,700.00
+97,17,Evelyn King,Munich,2025-04-07,completed,107,Headphones,Electronics,3,120.00,360.00
+98,18,Michael Wright,Frankfurt,2025-04-08,pending,108,Webcam,Electronics,4,75.00,300.00
+99,19,Abigail Scott,Berlin,2025-04-09,completed,109,USB Hub,Accessories,5,35.00,175.00
+100,20,Ethan Green,Hamburg,2025-04-10,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+101,1,Ava Patel,Berlin,2025-04-11,completed,101,Laptop,Electronics,2,900.00,1800.00
+102,2,Noah Kim,Munich,2025-04-12,completed,102,Monitor,Electronics,3,250.00,750.00
+103,3,Mia Garcia,Hamburg,2025-04-13,completed,103,Keyboard,Accessories,4,45.00,180.00
+104,4,Liam Chen,Berlin,2025-04-14,completed,104,Mouse,Accessories,5,25.00,125.00
+105,5,Emma Fischer,Cologne,2025-04-15,pending,105,Office Chair,Furniture,1,180.00,180.00
+106,6,Oliver Smith,Frankfurt,2025-04-16,completed,106,Office Desk,Furniture,2,350.00,700.00
+107,7,Sophia Weber,Munich,2025-04-17,completed,107,Headphones,Electronics,3,120.00,360.00
+108,8,Lucas Brown,Berlin,2025-04-18,completed,108,Webcam,Electronics,4,75.00,300.00
+109,9,Isabella Martin,Hamburg,2025-04-19,completed,109,USB Hub,Accessories,5,35.00,175.00
+110,10,James Wilson,Cologne,2025-04-20,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+111,11,Charlotte Lee,Berlin,2025-04-21,completed,101,Laptop,Electronics,2,900.00,1800.00
+112,12,Benjamin Clark,Munich,2025-04-22,pending,102,Monitor,Electronics,3,250.00,750.00
+113,13,Amelia Lewis,Frankfurt,2025-04-23,completed,103,Keyboard,Accessories,4,45.00,180.00
+114,14,Henry Walker,Hamburg,2025-04-24,completed,104,Mouse,Accessories,5,25.00,125.00
+115,15,Harper Hall,Berlin,2025-04-25,completed,105,Office Chair,Furniture,1,180.00,180.00
+116,16,Daniel Young,Cologne,2025-04-26,completed,106,Office Desk,Furniture,2,350.00,700.00
+117,17,Evelyn King,Munich,2025-04-27,completed,107,Headphones,Electronics,3,120.00,360.00
+118,18,Michael Wright,Frankfurt,2025-04-28,completed,108,Webcam,Electronics,4,75.00,300.00
+119,19,Abigail Scott,Berlin,2025-04-29,pending,109,USB Hub,Accessories,5,35.00,175.00
+120,20,Ethan Green,Hamburg,2025-04-30,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+121,1,Ava Patel,Berlin,2025-05-01,completed,101,Laptop,Electronics,2,900.00,1800.00
+122,2,Noah Kim,Munich,2025-05-02,completed,102,Monitor,Electronics,3,250.00,750.00
+123,3,Mia Garcia,Hamburg,2025-05-03,completed,103,Keyboard,Accessories,4,45.00,180.00
+124,4,Liam Chen,Berlin,2025-05-04,completed,104,Mouse,Accessories,5,25.00,125.00
+125,5,Emma Fischer,Cologne,2025-05-05,completed,105,Office Chair,Furniture,1,180.00,180.00
+126,6,Oliver Smith,Frankfurt,2025-05-06,pending,106,Office Desk,Furniture,2,350.00,700.00
+127,7,Sophia Weber,Munich,2025-05-07,completed,107,Headphones,Electronics,3,120.00,360.00
+128,8,Lucas Brown,Berlin,2025-05-08,completed,108,Webcam,Electronics,4,75.00,300.00
+129,9,Isabella Martin,Hamburg,2025-05-09,completed,109,USB Hub,Accessories,5,35.00,175.00
+130,10,James Wilson,Cologne,2025-05-10,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+131,11,Charlotte Lee,Berlin,2025-05-11,completed,101,Laptop,Electronics,2,900.00,1800.00
+132,12,Benjamin Clark,Munich,2025-05-12,completed,102,Monitor,Electronics,3,250.00,750.00
+133,13,Amelia Lewis,Frankfurt,2025-05-13,pending,103,Keyboard,Accessories,4,45.00,180.00
+134,14,Henry Walker,Hamburg,2025-05-14,completed,104,Mouse,Accessories,5,25.00,125.00
+135,15,Harper Hall,Berlin,2025-05-15,completed,105,Office Chair,Furniture,1,180.00,180.00
+136,16,Daniel Young,Cologne,2025-05-16,completed,106,Office Desk,Furniture,2,350.00,700.00
+137,17,Evelyn King,Munich,2025-05-17,completed,107,Headphones,Electronics,3,120.00,360.00
+138,18,Michael Wright,Frankfurt,2025-05-18,completed,108,Webcam,Electronics,4,75.00,300.00
+139,19,Abigail Scott,Berlin,2025-05-19,completed,109,USB Hub,Accessories,5,35.00,175.00
+140,20,Ethan Green,Hamburg,2025-05-20,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+141,1,Ava Patel,Berlin,2025-05-21,completed,101,Laptop,Electronics,2,900.00,1800.00
+142,2,Noah Kim,Munich,2025-05-22,completed,102,Monitor,Electronics,3,250.00,750.00
+143,3,Mia Garcia,Hamburg,2025-05-23,completed,103,Keyboard,Accessories,4,45.00,180.00
+144,4,Liam Chen,Berlin,2025-05-24,completed,104,Mouse,Accessories,5,25.00,125.00
+145,5,Emma Fischer,Cologne,2025-05-25,completed,105,Office Chair,Furniture,1,180.00,180.00
+146,6,Oliver Smith,Frankfurt,2025-05-26,completed,106,Office Desk,Furniture,2,350.00,700.00
+147,7,Sophia Weber,Munich,2025-05-27,pending,107,Headphones,Electronics,3,120.00,360.00
+148,8,Lucas Brown,Berlin,2025-05-28,completed,108,Webcam,Electronics,4,75.00,300.00
+149,9,Isabella Martin,Hamburg,2025-05-29,completed,109,USB Hub,Accessories,5,35.00,175.00
+150,10,James Wilson,Cologne,2025-05-30,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+151,11,Charlotte Lee,Berlin,2025-05-31,completed,101,Laptop,Electronics,2,900.00,1800.00
+152,12,Benjamin Clark,Munich,2025-06-01,completed,102,Monitor,Electronics,3,250.00,750.00
+153,13,Amelia Lewis,Frankfurt,2025-06-02,completed,103,Keyboard,Accessories,4,45.00,180.00
+154,14,Henry Walker,Hamburg,2025-06-03,pending,104,Mouse,Accessories,5,25.00,125.00
+155,15,Harper Hall,Berlin,2025-06-04,completed,105,Office Chair,Furniture,1,180.00,180.00
+156,16,Daniel Young,Cologne,2025-06-05,completed,106,Office Desk,Furniture,2,350.00,700.00
+157,17,Evelyn King,Munich,2025-06-06,completed,107,Headphones,Electronics,3,120.00,360.00
+158,18,Michael Wright,Frankfurt,2025-06-07,completed,108,Webcam,Electronics,4,75.00,300.00
+159,19,Abigail Scott,Berlin,2025-06-08,completed,109,USB Hub,Accessories,5,35.00,175.00
+160,20,Ethan Green,Hamburg,2025-06-09,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+161,1,Ava Patel,Berlin,2025-06-10,pending,101,Laptop,Electronics,2,900.00,1800.00
+162,2,Noah Kim,Munich,2025-06-11,completed,102,Monitor,Electronics,3,250.00,750.00
+163,3,Mia Garcia,Hamburg,2025-06-12,completed,103,Keyboard,Accessories,4,45.00,180.00
+164,4,Liam Chen,Berlin,2025-06-13,completed,104,Mouse,Accessories,5,25.00,125.00
+165,5,Emma Fischer,Cologne,2025-06-14,completed,105,Office Chair,Furniture,1,180.00,180.00
+166,6,Oliver Smith,Frankfurt,2025-06-15,completed,106,Office Desk,Furniture,2,350.00,700.00
+167,7,Sophia Weber,Munich,2025-06-16,completed,107,Headphones,Electronics,3,120.00,360.00
+168,8,Lucas Brown,Berlin,2025-06-17,pending,108,Webcam,Electronics,4,75.00,300.00
+169,9,Isabella Martin,Hamburg,2025-06-18,completed,109,USB Hub,Accessories,5,35.00,175.00
+170,10,James Wilson,Cologne,2025-06-19,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+171,11,Charlotte Lee,Berlin,2025-06-20,completed,101,Laptop,Electronics,2,900.00,1800.00
+172,12,Benjamin Clark,Munich,2025-06-21,completed,102,Monitor,Electronics,3,250.00,750.00
+173,13,Amelia Lewis,Frankfurt,2025-06-22,completed,103,Keyboard,Accessories,4,45.00,180.00
+174,14,Henry Walker,Hamburg,2025-06-23,completed,104,Mouse,Accessories,5,25.00,125.00
+175,15,Harper Hall,Berlin,2025-06-24,pending,105,Office Chair,Furniture,1,180.00,180.00
+176,16,Daniel Young,Cologne,2025-06-25,completed,106,Office Desk,Furniture,2,350.00,700.00
+177,17,Evelyn King,Munich,2025-06-26,completed,107,Headphones,Electronics,3,120.00,360.00
+178,18,Michael Wright,Frankfurt,2025-06-27,completed,108,Webcam,Electronics,4,75.00,300.00
+179,19,Abigail Scott,Berlin,2025-06-28,completed,109,USB Hub,Accessories,5,35.00,175.00
+180,20,Ethan Green,Hamburg,2025-06-29,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+181,1,Ava Patel,Berlin,2025-01-01,completed,101,Laptop,Electronics,2,900.00,1800.00
+182,2,Noah Kim,Munich,2025-01-02,pending,102,Monitor,Electronics,3,250.00,750.00
+183,3,Mia Garcia,Hamburg,2025-01-03,completed,103,Keyboard,Accessories,4,45.00,180.00
+184,4,Liam Chen,Berlin,2025-01-04,completed,104,Mouse,Accessories,5,25.00,125.00
+185,5,Emma Fischer,Cologne,2025-01-05,completed,105,Office Chair,Furniture,1,180.00,180.00
+186,6,Oliver Smith,Frankfurt,2025-01-06,completed,106,Office Desk,Furniture,2,350.00,700.00
+187,7,Sophia Weber,Munich,2025-01-07,completed,107,Headphones,Electronics,3,120.00,360.00
+188,8,Lucas Brown,Berlin,2025-01-08,completed,108,Webcam,Electronics,4,75.00,300.00
+189,9,Isabella Martin,Hamburg,2025-01-09,pending,109,USB Hub,Accessories,5,35.00,175.00
+190,10,James Wilson,Cologne,2025-01-10,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
+191,11,Charlotte Lee,Berlin,2025-01-11,completed,101,Laptop,Electronics,2,900.00,1800.00
+192,12,Benjamin Clark,Munich,2025-01-12,completed,102,Monitor,Electronics,3,250.00,750.00
+193,13,Amelia Lewis,Frankfurt,2025-01-13,completed,103,Keyboard,Accessories,4,45.00,180.00
+194,14,Henry Walker,Hamburg,2025-01-14,completed,104,Mouse,Accessories,5,25.00,125.00
+195,15,Harper Hall,Berlin,2025-01-15,completed,105,Office Chair,Furniture,1,180.00,180.00
+196,16,Daniel Young,Cologne,2025-01-16,pending,106,Office Desk,Furniture,2,350.00,700.00
+197,17,Evelyn King,Munich,2025-01-17,completed,107,Headphones,Electronics,3,120.00,360.00
+198,18,Michael Wright,Frankfurt,2025-01-18,completed,108,Webcam,Electronics,4,75.00,300.00
+199,19,Abigail Scott,Berlin,2025-01-19,completed,109,USB Hub,Accessories,5,35.00,175.00
+200,20,Ethan Green,Hamburg,2025-01-20,cancelled,110,Bookshelf,Furniture,1,220.00,220.00
